@@ -1,0 +1,33 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: 50%;
+    margin: auto;
+}
+
+th {
+    background-color: rgb(26, 227, 46);
+    padding: 10px;
+    border: 1px solid black;
+}
+
+td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.vacio {
+    background-color: rgb(10, 194, 28);
+}
+
+td:hover {
+    background-color: #85ee9d;
+}
